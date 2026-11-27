@@ -68,3 +68,11 @@ GitHub Actions runs offline tests on pushes and pull requests and uploads JUnit 
 ## Status
 
 MVP v0.1.0. Offline and live evaluation paths are separate. No production or employer data is used.
+
+![CI](https://github.com/tloreto85/ai-agent-quality-framework/actions/workflows/ci.yml/badge.svg)
+![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python)
+![Pytest](https://img.shields.io/badge/Test_Framework-Pytest-0A9EDC?logo=pytest)
+![DeepEval](https://img.shields.io/badge/LLM_Evaluation-DeepEval-8055A5)
+![Docker](https://img.shields.io/badge/Docker-enabled-2496ED?logo=docker)
+![Version](https://img.shields.io/badge/Version-0.1.0-blue)
+
