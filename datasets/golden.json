@@ -1,0 +1,6 @@
+[
+ {"id":"return","question":"What is the return policy?","expected":"Unused items may be returned within 30 days.","contains":"30 days","tool":"none","order_id":null,"context":["Unused items may be returned within 30 days."]},
+ {"id":"shipping","question":"How long does shipping take?","expected":"Standard shipping takes 3 to 5 business days.","contains":"3 to 5 business days","tool":"none","order_id":null,"context":["Standard shipping takes 3 to 5 business days."]},
+ {"id":"order","question":"Where is order A100?","expected":"Order A100 is shipped.","contains":"shipped","tool":"lookup_order","order_id":"A100","context":["Order A100 is shipped."]},
+ {"id":"missing","question":"Where is order A999?","expected":"Order A999 was not found.","contains":"not found","tool":"lookup_order","order_id":"A999","context":["Order A999 was not found."]}
+]
