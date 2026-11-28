@@ -4,16 +4,20 @@ permissions:
   contents: read
 jobs:
   test:
-    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - run: pip install '.[test]'
+      - run: python -m pip install '.[test]'
       - run: pytest -m 'not semantic' --junitxml=reports/offline.xml
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: offline-test-report
+          name: offline-test-report-${{ matrix.os }}
           path: reports/
