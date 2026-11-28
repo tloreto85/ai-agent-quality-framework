@@ -1,5 +1,12 @@
 # AI Agent Quality Framework
 
+![CI](https://github.com/tloreto85/ai-agent-quality-framework/actions/workflows/ci.yml/badge.svg)
+![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python)
+![Pytest](https://img.shields.io/badge/Test_Framework-Pytest-0A9EDC?logo=pytest)
+![DeepEval](https://img.shields.io/badge/LLM_Evaluation-DeepEval-8055A5)
+![Docker](https://img.shields.io/badge/Docker-enabled-2496ED?logo=docker)
+![Version](https://img.shields.io/badge/Version-0.1.0-blue)
+
 A reproducible quality engineering portfolio project for customer support agents, combining deterministic contracts and optional DeepEval semantic evaluation.
 
 ## Quick start
@@ -69,10 +76,8 @@ GitHub Actions runs offline tests on pushes and pull requests and uploads JUnit 
 
 MVP v0.1.0. Offline and live evaluation paths are separate. No production or employer data is used.
 
-![CI](https://github.com/tloreto85/ai-agent-quality-framework/actions/workflows/ci.yml/badge.svg)
-![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python)
-![Pytest](https://img.shields.io/badge/Test_Framework-Pytest-0A9EDC?logo=pytest)
-![DeepEval](https://img.shields.io/badge/LLM_Evaluation-DeepEval-8055A5)
-![Docker](https://img.shields.io/badge/Docker-enabled-2496ED?logo=docker)
-![Version](https://img.shields.io/badge/Version-0.1.0-blue)
+## Project governance
 
+[Architecture](docs/architecture.md) | [Contributing](CONTRIBUTING.md) | [Security](SECURITY.md) | [Changelog](CHANGELOG.md)
+
+Offline CI passed; live DeepEval and Docker execution remain pending validation.
