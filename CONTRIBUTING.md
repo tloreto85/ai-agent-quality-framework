@@ -11,4 +11,4 @@ pip install -e '.[test]'
 pytest -m 'not semantic' --junitxml=reports/offline.xml
 ```
 
-Add regression tests for behavior changes. Wait for CI before merging. Live tests are optional and may incur charges; document model, thresholds and results. Never commit secrets or real customer data. No open-source license has been selected yet; discuss external contributions with the maintainer.
+Add regression tests for behavior changes. Wait for CI before merging. Live tests are optional and may incur charges; document model, thresholds and results. Never commit secrets or real customer data. Contributions are subject to the MIT license.
