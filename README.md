@@ -1,5 +1,12 @@
 # AI Agent Quality Framework
 
+![CI](https://github.com/tloreto85/ai-agent-quality-framework/actions/workflows/ci.yml/badge.svg)
+![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python)
+![Pytest](https://img.shields.io/badge/Test_Framework-Pytest-0A9EDC?logo=pytest)
+![DeepEval](https://img.shields.io/badge/LLM_Evaluation-DeepEval-8055A5)
+![Docker](https://img.shields.io/badge/Docker-enabled-2496ED?logo=docker)
+![Version](https://img.shields.io/badge/Version-0.1.0-blue)
+
 A reproducible quality engineering portfolio project for customer support agents, combining deterministic contracts and optional DeepEval semantic evaluation.
 
 ## Quick start
@@ -56,7 +63,7 @@ docker run --rm ai-quality
 
 ## CI/CD
 
-GitHub Actions runs offline tests on pushes and pull requests and uploads JUnit reports. Configure required status checks separately to enforce merge gates. Live evaluation is intentionally opt-in.
+GitHub Actions is configured to run offline tests on Ubuntu and Windows on pushes and pull requests, uploading separate JUnit reports. Matrix results must be checked before release. Configure required status checks separately to enforce merge gates. Live evaluation is intentionally opt-in.
 
 ## Roadmap
 
@@ -69,10 +76,12 @@ GitHub Actions runs offline tests on pushes and pull requests and uploads JUnit 
 
 MVP v0.1.0. Offline and live evaluation paths are separate. No production or employer data is used.
 
-![CI](https://github.com/tloreto85/ai-agent-quality-framework/actions/workflows/ci.yml/badge.svg)
-![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python)
-![Pytest](https://img.shields.io/badge/Test_Framework-Pytest-0A9EDC?logo=pytest)
-![DeepEval](https://img.shields.io/badge/LLM_Evaluation-DeepEval-8055A5)
-![Docker](https://img.shields.io/badge/Docker-enabled-2496ED?logo=docker)
-![Version](https://img.shields.io/badge/Version-0.1.0-blue)
+## Project governance
 
+[Architecture](docs/architecture.md) | [Contributing](CONTRIBUTING.md) | [Security](SECURITY.md) | [Changelog](CHANGELOG.md)
+
+Maintainer-reported Docker runs (2026-11-27): Linux, Python 3.11.18, pytest 9.2.0; 8 passed, 6 deselected, 0 failures in 0.86s and 0.54s (volume-mounted run). Both generated `/app/reports/offline.xml`. Host artifact existence and build log not independently verified. DeepEval import recovery reported; exact dependency versions and live semantic results pending.
+
+## License
+
+[MIT](LICENSE).
