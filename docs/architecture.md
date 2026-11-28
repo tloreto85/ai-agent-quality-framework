@@ -18,4 +18,4 @@ flowchart TD
 
 ## Limitations
 
-Synthetic data only. One read-only tool call per response; no RAG or MCP yet. Fixed contexts are not retrieved documents. Faithfulness is not proof of factual accuracy. Two repetitions are not statistically robust. Live evaluation and Docker remain unverified. See [test strategy](test-strategy.md).
+Synthetic data only. One read-only tool call per response; no RAG or MCP yet. Fixed contexts are not retrieved documents. Faithfulness is not proof of factual accuracy. Two repetitions are not statistically robust. Docker offline execution was reported successful; live evaluation remains unverified. See [test strategy](test-strategy.md).
